@@ -14,7 +14,7 @@ I contribute to projects hosted by the [Cloud Native Computing Foundation](https
 | [Knative](https://github.com/knative/eventing) | [Create the missing JobSink Secret when an event is retried](https://github.com/knative/eventing/pull/9675) | ![status](https://img.shields.io/github/pulls/detail/state/knative/eventing/9675?label=PR) |
 | [Dapr](https://github.com/dapr/python-sdk) | [Do not lose or keep stale chunks when resuming a partial run](https://github.com/dapr/python-sdk/pull/1429) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1429?label=PR) |
 
-[See all my pull requests](https://github.com/pulls?q=is%3Apr+author%3AYashbhadiyadra)
+[See all my pull requests](https://github.com/search?q=author%3AYashbhadiyadra+created%3A%3E%3D2026-12-01+-user%3AYashbhadiyadra&type=pullrequests)
 
 ### My projects
 
