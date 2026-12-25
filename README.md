@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Yash
 
-<!--
-**Yashbhadiyadra/Yashbhadiyadra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI engineer in San Francisco. I work on RAG systems and on the ways they fail without telling anyone. I also lead the AWS San Francisco User Group.
 
-Here are some ideas to get you started:
+### Cloud native open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I contribute to projects hosted by the [Cloud Native Computing Foundation](https://www.cncf.io/projects/).
+
+| Project | My pull request | Status |
+|---|---|---|
+| [KAITO](https://github.com/kaito-project/kaito) | [Keep the stored document when an update fails](https://github.com/kaito-project/kaito/pull/2657) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2657?label=PR) |
+| [KAITO](https://github.com/kaito-project/kaito) | [Delete the Qdrant collection when an index is deleted](https://github.com/kaito-project/kaito/pull/2659) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2659?label=PR) |
+| [Istio](https://github.com/istio/istio) | [Push waypoint-bound services when waypoint endpoints change](https://github.com/istio/istio/pull/63600) | ![status](https://img.shields.io/github/pulls/detail/state/istio/istio/63600?label=PR) |
+| [Knative](https://github.com/knative/eventing) | [Create the missing JobSink Secret when an event is retried](https://github.com/knative/eventing/pull/9675) | ![status](https://img.shields.io/github/pulls/detail/state/knative/eventing/9675?label=PR) |
+| [Dapr](https://github.com/dapr/python-sdk) | [Do not lose or keep stale chunks when resuming a partial run](https://github.com/dapr/python-sdk/pull/1429) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1429?label=PR) |
+
+[See all my pull requests](https://github.com/pulls?q=is%3Apr+author%3AYashbhadiyadra)
+
+### My projects
+
+- [rag-harness](https://github.com/Yashbhadiyadra/rag-harness): RAG over the Kubernetes docs, with answers that cite their sources
+- [bedrock-grounding-bench](https://github.com/Yashbhadiyadra/bedrock-grounding-bench): a benchmark of hallucination checks on Amazon Bedrock
+
+### Find me
+
+[LinkedIn](https://www.linkedin.com/in/yashbhadiyadra) | [Linktree](https://linktr.ee/yashbhadiyadra)
