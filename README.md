@@ -9,14 +9,18 @@ I contribute to projects hosted by the [Cloud Native Computing Foundation](https
 | Project | My pull request | Status |
 |---|---|---|
 | [KAITO](https://github.com/kaito-project/kaito) | [Keep the stored document when an update fails](https://github.com/kaito-project/kaito/pull/2657) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2657?label=PR) |
+| [KAITO](https://github.com/kaito-project/kaito) | [Select the most relevant context for RAG chat on Qdrant](https://github.com/kaito-project/kaito/pull/2658) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2658?label=PR) |
 | [KAITO](https://github.com/kaito-project/kaito) | [Delete the Qdrant collection when an index is deleted](https://github.com/kaito-project/kaito/pull/2659) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2659?label=PR) |
+| [KAITO](https://github.com/kaito-project/kaito) | [Keep hybrid scores separate for concurrent Qdrant retrievals](https://github.com/kaito-project/kaito/pull/2660) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2660?label=PR) |
 | [KAITO](https://github.com/kaito-project/kaito) | [Keep all documents when requests create the same index at once](https://github.com/kaito-project/kaito/pull/2664) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2664?label=PR) |
 | [Istio](https://github.com/istio/istio) | [Push waypoint-bound services when waypoint endpoints change](https://github.com/istio/istio/pull/63600) | ![status](https://img.shields.io/github/pulls/detail/state/istio/istio/63600?label=PR) |
 | [Istio](https://github.com/istio/istio) | [Use the endpoint picker for InferencePools attached through a ListenerSet](https://github.com/istio/istio/pull/63605) | ![status](https://img.shields.io/github/pulls/detail/state/istio/istio/63605?label=PR) |
 | [Knative](https://github.com/knative/eventing) | [Create the missing JobSink Secret when an event is retried](https://github.com/knative/eventing/pull/9675) | ![status](https://img.shields.io/github/pulls/detail/state/knative/eventing/9675?label=PR) |
 | [Dapr](https://github.com/dapr/python-sdk) | [Do not lose or keep stale chunks when resuming a partial run](https://github.com/dapr/python-sdk/pull/1429) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1429?label=PR) |
+| [Dapr](https://github.com/dapr/python-sdk) | [Delete all chunks of large documents in Azure AI Search](https://github.com/dapr/python-sdk/pull/1430) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1430?label=PR) |
 | [Dapr](https://github.com/dapr/python-sdk) | [Keep active Strands sessions from expiring](https://github.com/dapr/python-sdk/pull/1432) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1432?label=PR) |
 | [Dapr](https://github.com/dapr/components-contrib) | [Subscribe again after a lost Postgres connection](https://github.com/dapr/components-contrib/pull/4869) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/components-contrib/4869?label=PR) |
+| [Dapr Agents](https://github.com/dapr/dapr-agents) | [Keep text chunks within the size limit](https://github.com/dapr/dapr-agents/pull/1048) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/dapr-agents/1048?label=PR) |
 
 [See all my pull requests](https://github.com/search?q=author%3AYashbhadiyadra+created%3A%3E%3D2026-12-01+-user%3AYashbhadiyadra&type=pullrequests)
 
