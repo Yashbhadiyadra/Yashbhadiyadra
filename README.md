@@ -20,6 +20,7 @@ I contribute to projects hosted by the [Cloud Native Computing Foundation](https
 | [Dapr](https://github.com/dapr/python-sdk) | [Delete all chunks of large documents in Azure AI Search](https://github.com/dapr/python-sdk/pull/1430) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1430?label=PR) |
 | [Dapr](https://github.com/dapr/python-sdk) | [Keep active Strands sessions from expiring](https://github.com/dapr/python-sdk/pull/1432) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/python-sdk/1432?label=PR) |
 | [Dapr](https://github.com/dapr/components-contrib) | [Subscribe again after a lost Postgres connection](https://github.com/dapr/components-contrib/pull/4869) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/components-contrib/4869?label=PR) |
+| [Dapr](https://github.com/dapr/components-contrib) | [Accept Postgres metadata values that are not strings](https://github.com/dapr/components-contrib/pull/4871) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/components-contrib/4871?label=PR) |
 | [Dapr Agents](https://github.com/dapr/dapr-agents) | [Keep text chunks within the size limit](https://github.com/dapr/dapr-agents/pull/1048) | ![status](https://img.shields.io/github/pulls/detail/state/dapr/dapr-agents/1048?label=PR) |
 
 [See all my pull requests](https://github.com/search?q=author%3AYashbhadiyadra+created%3A%3E%3D2026-12-01+-user%3AYashbhadiyadra&type=pullrequests)
