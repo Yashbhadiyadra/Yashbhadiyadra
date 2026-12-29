@@ -8,13 +8,13 @@ I contribute to projects hosted by the [Cloud Native Computing Foundation](https
 
 | Project | My pull request | Status |
 |---|---|---|
+| [Istio](https://github.com/istio/istio) | [Use the endpoint picker for InferencePools attached through a ListenerSet](https://github.com/istio/istio/pull/63605) | ![status](https://img.shields.io/github/pulls/detail/state/istio/istio/63605?label=PR) |
+| [KAITO](https://github.com/kaito-project/kaito) | [Delete the Qdrant collection when an index is deleted](https://github.com/kaito-project/kaito/pull/2659) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2659?label=PR) |
 | [KAITO](https://github.com/kaito-project/kaito) | [Keep the stored document when an update fails](https://github.com/kaito-project/kaito/pull/2657) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2657?label=PR) |
 | [KAITO](https://github.com/kaito-project/kaito) | [Select the most relevant context for RAG chat on Qdrant](https://github.com/kaito-project/kaito/pull/2658) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2658?label=PR) |
-| [KAITO](https://github.com/kaito-project/kaito) | [Delete the Qdrant collection when an index is deleted](https://github.com/kaito-project/kaito/pull/2659) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2659?label=PR) |
 | [KAITO](https://github.com/kaito-project/kaito) | [Keep hybrid scores separate for concurrent Qdrant retrievals](https://github.com/kaito-project/kaito/pull/2660) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2660?label=PR) |
 | [KAITO](https://github.com/kaito-project/kaito) | [Keep all documents when requests create the same index at once](https://github.com/kaito-project/kaito/pull/2664) | ![status](https://img.shields.io/github/pulls/detail/state/kaito-project/kaito/2664?label=PR) |
 | [Istio](https://github.com/istio/istio) | [Push waypoint-bound services when waypoint endpoints change](https://github.com/istio/istio/pull/63600) | ![status](https://img.shields.io/github/pulls/detail/state/istio/istio/63600?label=PR) |
-| [Istio](https://github.com/istio/istio) | [Use the endpoint picker for InferencePools attached through a ListenerSet](https://github.com/istio/istio/pull/63605) | ![status](https://img.shields.io/github/pulls/detail/state/istio/istio/63605?label=PR) |
 | [Knative](https://github.com/knative/eventing) | [Create the missing JobSink Secret when an event is retried](https://github.com/knative/eventing/pull/9675) | ![status](https://img.shields.io/github/pulls/detail/state/knative/eventing/9675?label=PR) |
 | [CRI-O](https://github.com/cri-o/cri-o) | [Keep the exit code when a command does not read all of its input](https://github.com/cri-o/cri-o/pull/10731) | ![status](https://img.shields.io/github/pulls/detail/state/cri-o/cri-o/10731?label=PR) |
 | [CRI-O](https://github.com/cri-o/cri-o) | [Send all output before closing a terminal session](https://github.com/cri-o/cri-o/pull/10732) | ![status](https://img.shields.io/github/pulls/detail/state/cri-o/cri-o/10732?label=PR) |
